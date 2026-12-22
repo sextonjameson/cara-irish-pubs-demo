@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Cara Irish Pubs — Website Concept by Supire AI</title>
+  <meta name="description" content="A website concept for Cara Irish Pubs by Supire AI. Not the official Cara Irish Pubs website.">
+  <meta name="theme-color" content="#F4F3EE">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="media/pour/pour_000.webp" media="(min-width: 821px)">
+  <link rel="preload" as="image" href="media/pour/m_000.webp" media="(max-width: 820px)">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#story">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="wordmark" href="#top" aria-label="Cara Irish Pubs — back to top">
+        <span class="wordmark__cara">CARA</span>
+        <span class="wordmark__sub">Irish Pubs</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#pubs">Our Pubs</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#events">Watch Parties</a>
+        <a href="#private">Private Events</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="nav__icon" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/order" aria-label="Order online from The Local Irish Pub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>
+        </a>
+        <a class="pill" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/reservations">Reservations</a>
+        <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="#pubs"><span>01</span>Our Pubs</a>
+      <a href="#favorites"><span>02</span>Favorites</a>
+      <a href="#events"><span>03</span>Watch Parties</a>
+      <a href="#private"><span>04</span>Private Events</a>
+      <a href="#visit"><span>05</span>Visit</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--green" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/reservations">Reserve a table</a>
+      <a class="btn btn--line" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/order">Order online</a>
+      <p class="menu__note">Concept by Supire AI — not the official Cara Irish Pubs website.</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO: SCROLL-DRIVEN POUR ============ -->
+    <section class="seq" id="top" aria-label="Céad míle fáilte — a proper pour">
+      <div class="seq__stage" id="stage">
+        <div class="seq__bgword" aria-hidden="true"><span>PROPER</span> <span>POUR</span></div>
+
+        <canvas class="seq__canvas" id="pour" role="img" aria-label="A stout being poured into a pint glass and settling with a creamy head"></canvas>
+        <img class="seq__poster" src="media/pour-poster.webp" alt="" width="600" height="818">
+
+        <svg class="seq__lines" id="seqLines" aria-hidden="true">
+          <g class="g-annot"><line id="annotLine"/><circle id="annotDot" r="3"/></g>
+          <g class="g-cards">
+            <line data-l="0"/><line data-l="1"/><line data-l="2"/><line data-l="3"/>
+            <circle data-d="0" r="2.5"/><circle data-d="1" r="2.5"/><circle data-d="2" r="2.5"/><circle data-d="3" r="2.5"/>
+          </g>
+        </svg>
+
+        <div class="seq__annot" id="annot" aria-hidden="true">
+          <span>The head</span> <span>· Creamy &amp; settled</span>
+        </div>
+
+        <ul class="seq__cards" id="cards" aria-label="Pint callouts">
+          <li class="card" data-side="l"><span class="card__k"><b>01</b> / Pint</span><span class="card__d">Poured properly, to be exact.</span></li>
+          <li class="card" data-side="l"><span class="card__k"><b>02</b> / Stout</span><span class="card__d">Dark, smooth &amp; settled.</span></li>
+          <li class="card" data-side="r"><span class="card__k"><b>03</b> / Craic</span><span class="card__d">Good company, good story.</span></li>
+          <li class="card" data-side="r"><span class="card__k"><b>04</b> / Sláinte</span><span class="card__d">To your health.</span></li>
+        </ul>
+
+        <div class="seq__steps" id="steps">
+          <div class="step step--1" data-step="1">
+            <div class="step__inner">
+              <div class="step__top">
+                <p class="eyebrow">Cara Irish Pubs <span class="dot">·</span> Minneapolis</p>
+                <h1 class="step__title step__title--hero">
+                  <span class="l1">Céad míle</span>
+                  <span class="l2">fáilte.</span>
+                </h1>
+                <p class="step__italic">(100 thousand welcomes)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="step step--2" data-step="2">
+            <div class="step__inner">
+              <div class="step__top">
+                <p class="eyebrow"><span class="eyebrow__n">02</span> The pour</p>
+                <h2 class="step__title">Expertly <em>poured</em> pints.</h2>
+              </div>
+              <div class="step__bottom">
+                <p class="step__p">From energetic football watch parties with expertly poured pints (proper pours, to be exact) to cozy snugs perfect for savoring our renowned Fish &amp; Chips.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="step step--3" data-step="3">
+            <div class="step__inner">
+              <div class="step__top">
+                <p class="eyebrow"><span class="eyebrow__n">03</span> The settle</p>
+                <h2 class="step__title">Let it <em>settle.</em></h2>
+              </div>
+              <div class="step__bottom">
+                <p class="step__p">Good things take a moment. Belly up to the bar; a good story awaits.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="step step--4" data-step="4">
+            <div class="step__inner">
+              <div class="step__top">
+                <p class="eyebrow"><span class="eyebrow__n">04</span> The craic</p>
+                <h2 class="step__title step__title--long">You say soccer, I say football, we all say <em>sláinte.</em></h2>
+              </div>
+              <div class="step__bottom">
+                <a class="hint" href="#story">
+                  <span class="hint__line" aria-hidden="true"></span>
+                  Continue to our story
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="seq__num" aria-hidden="true">
+          <span class="seq__num-big">
+            <i data-n="1">01</i><i data-n="2">02</i><i data-n="3">03</i><i data-n="4">04</i>
+          </span>
+          <span class="seq__num-of">/ 04</span>
+        </div>
+
+        <div class="seq__cue" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="seq__cue-line"></span>
+        </div>
+
+        <div class="seq__progress" aria-hidden="true">
+          <span class="seq__progress-fill"></span>
+          <span class="seq__progress-tick" style="--t:0"></span>
+          <span class="seq__progress-tick" style="--t:.25"></span>
+          <span class="seq__progress-tick" style="--t:.5"></span>
+          <span class="seq__progress-tick" style="--t:.75"></span>
+        </div>
+      </div>
+      <div class="seq__stack" id="seqStack"></div>
+    </section>
+
+    <!-- ============ A. OUR STORY ============ -->
+    <section class="story section" id="story">
+      <div class="wrap story__grid">
+        <div class="story__copy reveal">
+          <p class="eyebrow eyebrow--rule">Our story</p>
+          <h2 class="h2">Three pubs,<br><em>one warm</em> welcome.</h2>
+          <p class="lead">We have three pubs in the Cara Irish Pub family, each of them different from the next and all full of the Emerald Isle spirit!</p>
+          <ol class="story__index">
+            <li><a href="#pub-local"><span>01</span>The Local – Minneapolis</a></li>
+            <li><a href="#pub-kierans"><span>02</span>Kieran’s Irish Pub</a></li>
+            <li><a href="#pub-westend"><span>03</span>The Local – West End</a></li>
+          </ol>
+        </div>
+
+        <figure class="story__photo story__photo--main reveal">
+          <img src="media/welcome.webp" alt="A warm welcome inside a Cara Irish pub" width="931" height="1100" loading="lazy" decoding="async">
+        </figure>
+
+        <figure class="story__photo story__photo--second reveal">
+          <img src="media/pub-interior.webp" alt="Wood-panelled pub interior with warm lighting" width="1400" height="931" loading="lazy" decoding="async">
+        </figure>
+
+        <blockquote class="story__quote reveal">
+          <p>“Our Vision is to be known as the world’s <em>friendliest</em> pubs.”</p>
+          <cite>— Cara Irish Pubs</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ B. OUR PUBS ============ -->
+    <section class="pubs section" id="pubs">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow eyebrow--rule">Our pubs</p>
+          <h2 class="h2">Each different from the next, <em>all full of spirit.</em></h2>
+        </header>
+
+        <article class="pub reveal" id="pub-local">
+          <figure class="pub__photo">
+            <img src="media/bar-taps.webp" alt="A row of beer taps along the bar at The Local" width="1400" height="931" loading="lazy" decoding="async">
+          </figure>
+          <div class="pub__body">
+            <p class="pub__no">No. 01 <span>Downtown Minneapolis</span></p>
+            <h3 class="pub__name">The Local <em>– Minneapolis</em></h3>
+            <p class="pub__text">The Local opened on December 18, 1997 uniquely located in the heart of downtown Minneapolis, on the corner of 10th and Nicollet Mall. Encompassing 11,000 square feet—making us one of the largest Pubs in North America. Home to an 80-foot hand-carved back bar.</p>
+            <dl class="pub__meta">
+              <div><dt>Address</dt><dd>931 Nicollet Mall, Minneapolis, MN 55402</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+16124522222">612.452.2222</a></dd></div>
+            </dl>
+            <a class="tlink" href="https://thelocalminneapolis.com/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="pub pub--flip reveal" id="pub-kierans">
+          <figure class="pub__photo">
+            <img src="media/bar-shelves.webp" alt="Back bar shelves lined with bottles at Kieran’s Irish Pub" width="1400" height="931" loading="lazy" decoding="async">
+          </figure>
+          <div class="pub__body">
+            <p class="pub__no">No. 02 <span>Since 1994</span></p>
+            <h3 class="pub__name">Kieran’s <em>Irish Pub</em></h3>
+            <p class="pub__tag">Where Skol meets Sláinte</p>
+            <p class="pub__text">Kieran’s Irish Pub has been the original Irish experience in downtown Minneapolis since 1994.</p>
+            <dl class="pub__meta">
+              <div><dt>Address</dt><dd>85 N 6th St, Minneapolis, MN 55403</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+16122598840">612.259.8840</a></dd></div>
+            </dl>
+            <a class="tlink" href="https://kierans.com/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="pub reveal" id="pub-westend">
+          <figure class="pub__photo">
+            <img src="media/cheers-snug.webp" alt="Friends raising a toast in a cosy snug" width="1400" height="931" loading="lazy" decoding="async">
+          </figure>
+          <div class="pub__body">
+            <p class="pub__no">No. 03 <span>St. Louis Park</span></p>
+            <h3 class="pub__name">The Local <em>– West End</em></h3>
+            <p class="pub__text">The Local – West End in St. Louis Park opened in 2019, bringing The Shops at West End all the charm of Ireland. Cosy up in one of our snugs and watch the world go by.</p>
+            <dl class="pub__meta">
+              <div><dt>Address</dt><dd>1607 Park Place Blvd., St. Louis Park, MN 55416</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+19522470200">952.247.0200</a></dd></div>
+            </dl>
+            <a class="tlink" href="https://thelocalwestend.com/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ C. PUB FAVORITES ============ -->
+    <section class="fav section" id="favorites">
+      <div class="wrap">
+        <header class="sec-head sec-head--center reveal">
+          <p class="eyebrow">Pub favorites</p>
+          <h2 class="h2 h2--caps">Pub favorites,<br><em>poured &amp; plated.</em></h2>
+        </header>
+
+        <div class="fav__grid">
+          <figure class="fav__hero reveal">
+            <img src="media/fish-and-chips.webp" alt="Fish and chips with tartar sauce" width="1400" height="709" loading="lazy" decoding="async">
+            <figcaption><span>Fig. 01</span> Fish &amp; Chips</figcaption>
+          </figure>
+
+          <ol class="menu-list reveal">
+            <li>
+              <span class="menu-list__n">01</span>
+              <div>
+                <h3>Fish &amp; Chips</h3>
+                <p>Lightly battered and fried cod, served with chips, and homemade tartar sauce—Sláinte!</p>
+              </div>
+            </li>
+            <li>
+              <span class="menu-list__n">02</span>
+              <div>
+                <h3>Reuben Sandwich</h3>
+                <p>A harmony of pub favorites: house-made slow-roasted corned beef, Swiss cheese, and sauerkraut, drizzled with homemade Thousand Island aioli, on toasted caraway rye bread.</p>
+              </div>
+            </li>
+            <li>
+              <span class="menu-list__n">03</span>
+              <div>
+                <h3>Bangers &amp; Mash</h3>
+                <p>Juicy locally-sourced Irish bangers are served with a classic garden medley of carrots and peas atop of a pillowy mound of mashed potatoes, smothered in a rich gravy</p>
+              </div>
+            </li>
+            <li>
+              <span class="menu-list__n">04</span>
+              <div>
+                <h3>Pub Wings</h3>
+                <p>One pound of crispy bone-in wings — buffalo, barbeque or house dry rub</p>
+              </div>
+            </li>
+            <li class="menu-list__more">
+              <span class="menu-list__n">+</span>
+              <div>
+                <p class="eyebrow">Also on the board</p>
+                <p class="menu-list__also">Celtic Knot Pretzel <i>·</i> Corned Beef Croquettes <i>·</i> Gaelic Whiskey Bites</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="fav__pair">
+          <figure class="fav__pic fav__pic--a reveal">
+            <img src="media/reuben.webp" alt="Reuben sandwich on toasted rye" width="1180" height="789" loading="lazy" decoding="async">
+            <figcaption><span>Fig. 02</span> Reuben Sandwich</figcaption>
+          </figure>
+          <figure class="fav__pic fav__pic--b reveal">
+            <img src="media/wings.webp" alt="A plate of crispy pub wings" width="1400" height="681" loading="lazy" decoding="async">
+            <figcaption><span>Fig. 03</span> Pub Wings</figcaption>
+          </figure>
+          <div class="fav__cta reveal">
+            <a class="tlink tlink--big" href="https://carairishpubs.com/menu/" target="_blank" rel="noopener">View the menu <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D. EVENTS & WATCH PARTIES ============ -->
+    <section class="events" id="events">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Premier League</span><i>✦</i><span>La Liga</span><i>✦</i><span>GAA</span><i>✦</i><span>Six Nations Rugby</span><i>✦</i><span>Live Music</span><i>✦</i>
+          <span>Premier League</span><i>✦</i><span>La Liga</span><i>✦</i><span>GAA</span><i>✦</i><span>Six Nations Rugby</span><i>✦</i><span>Live Music</span><i>✦</i>
+        </div>
+      </div>
+
+      <div class="wrap events__grid">
+        <div class="events__copy reveal">
+          <p class="eyebrow eyebrow--gold">Events &amp; watch parties</p>
+          <h2 class="h2 h2--light">Football watch parties are the <em>name of the game</em> here.</h2>
+          <p class="events__kicker">Catch Every Premier League Match at The Local Minneapolis!</p>
+          <p class="events__p">Downtown’s Ultimate Watch Party Destination for Premier League Fans</p>
+
+          <ul class="events__list">
+            <li><span>01</span>Premier League watch parties</li>
+            <li><span>02</span>La Liga watch parties</li>
+            <li><span>03</span>GAA watch parties</li>
+            <li><span>04</span>Six Nations Rugby watch parties</li>
+            <li><span>05</span>Live music</li>
+          </ul>
+
+          <a class="tlink tlink--gold" href="https://thelocalminneapolis.com/pub-events/" target="_blank" rel="noopener">See pub events <span aria-hidden="true">→</span></a>
+        </div>
+
+        <figure class="events__photo events__photo--a reveal">
+          <img src="media/watch-party.webp" alt="A crowd of fans at a pub watch party" width="1400" height="933" loading="lazy" decoding="async">
+        </figure>
+        <figure class="events__photo events__photo--b reveal">
+          <img src="media/cheers-friends.webp" alt="Friends clinking glasses together" width="1400" height="933" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ E. PRIVATE EVENTS ============ -->
+    <section class="private section" id="private">
+      <div class="wrap private__grid">
+        <div class="private__head reveal">
+          <p class="eyebrow eyebrow--rule">Private events</p>
+          <h2 class="h2 h2--caps">Private events <em>&amp; parties</em></h2>
+          <p class="lead">Like the pubs in the mother-land, we’re here for any moment in your life and no better place to host a birthday, wedding, Irish wake, retirement, bachelor/ette shindig, bon voyage fete, fundraiser, or simple celebration of life.</p>
+          <a class="tlink" href="https://carairishpubs.com/private-events-the-local-minneapolis/" target="_blank" rel="noopener">Plan a private event <span aria-hidden="true">→</span></a>
+        </div>
+
+        <figure class="private__photo reveal">
+          <img src="media/friends-table.webp" alt="A group of friends gathered on the patio of a Cara Irish pub" width="1400" height="931" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="rooms reveal">
+          <div class="rooms__group">
+            <h3 class="rooms__venue">The Local – Minneapolis</h3>
+            <ul>
+              <li><span class="rooms__name">The Hollow</span><span class="rooms__cap">60 seated</span></li>
+              <li><span class="rooms__name">The Choir</span><span class="rooms__cap">40–50 mostly standing</span></li>
+              <li><span class="rooms__name">The Sanctuary</span><span class="rooms__cap">24 seated</span></li>
+              <li><span class="rooms__name">The Boardroom</span><span class="rooms__cap">12 seated</span></li>
+            </ul>
+          </div>
+          <div class="rooms__group">
+            <h3 class="rooms__venue">The Local – West End</h3>
+            <ul>
+              <li><span class="rooms__name">The Cooper’s Room</span><span class="rooms__cap">40 seated</span></li>
+              <li><span class="rooms__name">The Cutting Room</span><span class="rooms__cap">24 seated</span></li>
+              <li><span class="rooms__name">Wilde’s Corner</span><span class="rooms__cap">20 seated</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. RESERVATIONS & ORDER ============ -->
+    <section class="reserve section" id="reservations">
+      <div class="wrap reserve__grid">
+        <figure class="reserve__photo reveal">
+          <img src="media/server.webp" alt="A server bringing drinks to the table" width="931" height="1100" loading="lazy" decoding="async">
+        </figure>
+        <div class="reserve__copy reveal">
+          <p class="eyebrow eyebrow--rule">Reservations &amp; order</p>
+          <h2 class="h2 h2--xl">Pull up<br>a <em>chair.</em></h2>
+          <p class="lead">Book your table or order online from The Local Irish Pub.</p>
+          <div class="reserve__btns">
+            <a class="bigbtn bigbtn--green" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/reservations">
+              <span class="bigbtn__k">01 / Dine in</span>
+              <span class="bigbtn__t">Reserve a table</span>
+              <span class="bigbtn__a" aria-hidden="true">→</span>
+            </a>
+            <a class="bigbtn bigbtn--line" href="https://restaurant-supire-ai-production.up.railway.app/r/the-local-irish-pub/embed/order">
+              <span class="bigbtn__k">02 / Take away</span>
+              <span class="bigbtn__t">Order online</span>
+              <span class="bigbtn__a" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <p class="reserve__note">Reservations and online ordering shown here are for The Local Irish Pub.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ G. VISIT / HOURS ============ -->
+    <section class="visit section" id="visit">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow eyebrow--rule">Visit</p>
+          <h2 class="h2">Come in, <em>sit a while.</em></h2>
+        </header>
+
+        <div class="visit__cols">
+          <article class="hours reveal">
+            <h3 class="hours__name">The Local <em>– Minneapolis</em></h3>
+            <p class="hours__addr">931 Nicollet Mall<br>Minneapolis, MN 55402</p>
+            <a class="hours__tel" href="tel:+16124522222">612.452.2222</a>
+            <dl class="hours__list">
+              <div><dt>Monday</dt><dd>10:00 am – 11:00 pm</dd></div>
+              <div><dt>Tuesday–Thursday</dt><dd>11:00 am – 11:00 pm</dd></div>
+              <div><dt>Friday–Saturday</dt><dd>11:00 am – 12:00 am</dd></div>
+              <div><dt>Sunday</dt><dd>11:00 am – 9:00 pm</dd></div>
+            </dl>
+          </article>
+
+          <article class="hours reveal">
+            <h3 class="hours__name">The Local <em>– West End</em></h3>
+            <p class="hours__addr">1607 Park Place Blvd.<br>St. Louis Park, MN 55416</p>
+            <a class="hours__tel" href="tel:+19522470200">952.247.0200</a>
+            <dl class="hours__list">
+              <div><dt>Monday</dt><dd>10:00 am – 12:00 am</dd></div>
+              <div><dt>Tuesday–Friday</dt><dd>11:00 am – 10:00 pm</dd></div>
+              <div><dt>Saturday</dt><dd>10:00 am – 10:00 pm</dd></div>
+              <div><dt>Sunday</dt><dd>10:00 am – 2:00 pm</dd></div>
+            </dl>
+          </article>
+
+          <article class="hours reveal">
+            <h3 class="hours__name">Kieran’s <em>Irish Pub</em></h3>
+            <p class="hours__addr">85 N 6th St<br>Minneapolis, MN 55403</p>
+            <a class="hours__tel" href="tel:+16122598840">612.259.8840</a>
+            <dl class="hours__list">
+              <div><dt>Monday</dt><dd>10:00 am – 2:00 am</dd></div>
+              <div><dt>Tuesday–Wednesday</dt><dd>11:00 am – Close</dd></div>
+              <div><dt>Thursday</dt><dd>2:00 pm – Close</dd></div>
+              <div><dt>Friday</dt><dd>11:00 am – 2:00 am</dd></div>
+              <div><dt>Saturday</dt><dd>8:00 am – 2:00 am</dd></div>
+              <div><dt>Sunday</dt><dd>10:00 am – 2:00 am</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ H. FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__big" aria-hidden="true">Sláinte<em>.</em></p>
+      <div class="footer__row">
+        <div class="footer__brand">
+          <span class="wordmark wordmark--light"><span class="wordmark__cara">CARA</span><span class="wordmark__sub">Irish Pubs</span></span>
+          <p>Three pubs, one warm welcome.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="#pubs">Our Pubs</a>
+          <a href="#favorites">Favorites</a>
+          <a href="#events">Watch Parties</a>
+          <a href="#private">Private Events</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <nav class="footer__links" aria-label="Pub websites">
+          <a href="https://thelocalminneapolis.com/" target="_blank" rel="noopener">The Local – Minneapolis</a>
+          <a href="https://kierans.com/" target="_blank" rel="noopener">Kieran’s Irish Pub</a>
+          <a href="https://thelocalwestend.com/" target="_blank" rel="noopener">The Local – West End</a>
+          <a href="https://carairishpubs.com/menu/" target="_blank" rel="noopener">Menu</a>
+        </nav>
+      </div>
+      <p class="footer__note">Website concept/demo by Supire AI — not the official Cara Irish Pubs website.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
