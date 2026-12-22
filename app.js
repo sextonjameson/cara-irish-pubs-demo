@@ -256,17 +256,20 @@
     state.W = W; state.H = H;
 
     var glassFrac = GLASS.y1 - GLASS.y0;
-    var glassH, glassCY;
+    var glassH, fH, fTop;
     if (mobile) {
       glassH = Math.min(H * 0.44, W * 1.0);
-      glassCY = H * 0.60;
+      fH = glassH / glassFrac;
+      fTop = H * 0.60 - fH * (GLASS.y0 + GLASS.y1) / 2;
     } else {
-      glassH = H * 0.76;
-      glassCY = H * 0.53;
+      // Pin the frame's top edge just above the viewport (−1% of its height)
+      // so the bottle's top is never sliced by the stage, while the glass,
+      // its base and its shadow stay fully in view.
+      fH = H;
+      fTop = -0.01 * fH;
+      glassH = fH * glassFrac;
     }
-    var fH = glassH / glassFrac;
     var fW = fH * 600 / 818;
-    var fTop = glassCY - fH * (GLASS.y0 + GLASS.y1) / 2;
     var fLeft = W / 2 - fW * (GLASS.x0 + GLASS.x1) / 2;
 
     canvas.style.width = fW + 'px';
@@ -286,6 +289,12 @@
       w: fW * (GLASS.x1 - GLASS.x0),
       h: glassH
     };
+
+    // Room left of the glass for the opening headline (desktop): the
+    // step-1 block is sized to this so "fáilte." never touches the glass.
+    var padL = parseFloat(getComputedStyle(steps[0]).paddingLeft) || 0;
+    var room = state.glass.x - padL - Math.max(32, W * 0.035);
+    stage.style.setProperty('--hero-room', Math.max(200, Math.round(room)) + 'px');
 
     if (state.mobile !== mobile) {
       state.mobile = mobile;
