@@ -217,6 +217,63 @@
     return -1;
   }
 
+  /* ---------- glass logo ---------- */
+  // Guinness logo printed on the glass. Placement is in frame space
+  // (fractions of the canvas), so it stays locked to the glass.
+  // The PNGs are 1112x954: the 1016x858 artwork centred inside 48 px of
+  // transparent padding on every side. w and aspect describe the whole
+  // padded image, scaled up by 1112/1016 so the artwork itself stays 0.25
+  // of the canvas width. The padding is symmetric, so cx/cy (the artwork
+  // centre) are unchanged.
+  var LOGO = { w: 0.25 * 1112 / 1016, cx: 0.5, cy: 302 / 818, aspect: 954 / 1112, f0: 78, f1: 88 };
+  var logoDark = { img: null, ready: false };
+  var logoLight = { img: null, ready: false };
+
+  function loadLogo(slot, src) {
+    try {
+      var img = new Image();
+      img.decoding = 'async';
+      img.onload = function () {
+        slot.img = img;
+        slot.ready = true;
+        drawFrame(true);
+      };
+      img.onerror = function () {};
+      img.src = src;
+    } catch (e) { /* fail silently */ }
+  }
+
+  function drawLogo(idx) {
+    if (!logoDark.ready && !logoLight.ready) return;
+    var t = clamp((idx - LOGO.f0) / (LOGO.f1 - LOGO.f0), 0, 1);
+    t = t * t * (3 - 2 * t);
+    var lw = canvas.width * LOGO.w;
+    var lh = lw * LOGO.aspect;
+    var lx = canvas.width * LOGO.cx - lw / 2;
+    var ly = canvas.height * LOGO.cy - lh / 2;
+    ctx.save();
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.shadowColor = 'rgba(18,10,4,0.40)';
+    ctx.shadowBlur = lw * 0.012;
+    ctx.shadowOffsetX = lw * 0.006;
+    ctx.shadowOffsetY = lw * 0.012;
+    if (logoDark.ready) {
+      ctx.globalAlpha = 1;
+      ctx.drawImage(logoDark.img, lx, ly, lw, lh);
+      if (logoLight.ready && t > 0) {
+        ctx.globalAlpha = t;
+        ctx.drawImage(logoLight.img, lx, ly, lw, lh);
+      }
+    } else if (t > 0.5) {
+      ctx.globalAlpha = 1;
+      ctx.drawImage(logoLight.img, lx, ly, lw, lh);
+    }
+    ctx.globalAlpha = 1;
+    ctx.restore();
+  }
+
   /* ---------- drawing ---------- */
   function paintBlank() {
     // White * multiply == page background, so this is invisible (never black).
@@ -239,8 +296,12 @@
     ctx.fillStyle = DODGE;
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.globalCompositeOperation = 'source-over';
+    drawLogo(idx);
     state.drawn = idx;
   }
+
+  loadLogo(logoDark, 'media/guinness-logo-dark.png');
+  loadLogo(logoLight, 'media/guinness-logo-light.png');
 
   var drawQueued = false;
   function scheduleDraw() {
